@@ -1,0 +1,85 @@
+{
+  "_note": "Aggregate figures only. Same runtime (renikud_onnx.G2P from this repo, exact_map default) and same scorers for all rows. RenikudPlus and hebnikud-v9 were measured on an RTX 3090, KolAI-Nikud v10c on an RTX 4090 (FP16 card noise: hebnikud-v9 gives gt WER 9.97 on the 3090 and 10.01 on the 4090, MILIM identical). milim = official src/evaluate.py logic on MILIM-Bench (public); gt_250 = gt.tsv of thewh1teagle/heb-g2p-benchmark (public); telephony_halakha_200_private, ear_trap_48_private and critical_10_private are PRIVATE sets: sentences are not released, only these totals.",
+  "models": {
+    "notmax123/RenikudPlus (FP16 ONNX, CUDA)": {
+      "milim_exact_pct": 71.63,
+      "milim_n_exact": 1184,
+      "milim_n": 1653,
+      "milim_1_minus_wer_pct": 83.5,
+      "gt_250": {
+        "per_pct": 2.14,
+        "wer_pct": 10.2,
+        "sentence_exact_pct": 30.0
+      },
+      "telephony_halakha_200_private": {
+        "wer_pct": 18.16,
+        "per_pct": 4.74
+      },
+      "ear_trap_48_private": {
+        "wer_pct": 12.92,
+        "per_pct": 3.29
+      },
+      "critical_10_private_passed": 3
+    },
+    "showf/hebnikud-v9 (FP16 ONNX, CUDA)": {
+      "milim_exact_pct": 73.38,
+      "milim_n_exact": 1213,
+      "milim_n": 1653,
+      "milim_1_minus_wer_pct": 84.47,
+      "gt_250": {
+        "per_pct": 2.09,
+        "wer_pct": 9.97,
+        "sentence_exact_pct": 30.8
+      },
+      "telephony_halakha_200_private": {
+        "wer_pct": 12.45,
+        "per_pct": 3.45
+      },
+      "ear_trap_48_private": {
+        "wer_pct": 7.43,
+        "per_pct": 1.66
+      },
+      "critical_10_private_passed": 10
+    },
+    "KolAI-Nikud v10c (FP16 ONNX, CUDA)": {
+      "milim_exact_pct": 73.08,
+      "milim_n_exact": 1208,
+      "milim_n": 1653,
+      "milim_1_minus_wer_pct": 84.18,
+      "gt_250": {
+        "per_pct": 2.19,
+        "wer_pct": 10.51,
+        "sentence_exact_pct": 29.6
+      },
+      "telephony_halakha_200_private": {
+        "wer_pct": 9.22,
+        "per_pct": 2.57
+      },
+      "ear_trap_48_private": {
+        "wer_pct": 4.42,
+        "per_pct": 1.04
+      },
+      "critical_10_private_passed": 9
+    },
+    "KolAI-Nikud v10c (INT8 ONNX, CPU)": {
+      "milim_exact_pct": 73.08,
+      "milim_n_exact": 1208,
+      "milim_n": 1653,
+      "milim_1_minus_wer_pct": 84.12,
+      "gt_250": {
+        "per_pct": 2.25,
+        "wer_pct": 10.63,
+        "sentence_exact_pct": 30.4
+      },
+      "telephony_halakha_200_private": {
+        "wer_pct": 9.1,
+        "per_pct": 2.57
+      },
+      "ear_trap_48_private": {
+        "wer_pct": 4.6,
+        "per_pct": 1.07
+      },
+      "critical_10_private_passed": 9
+    }
+  }
+}

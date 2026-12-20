@@ -1,0 +1,14 @@
+model        category                items    1-WER    1-CER    Exact    n_exact
+-----------  --------------------  -------  -------  -------  -------  ---------
+KolAI-Nikud  ALL                      1653   0.8418   0.9611   0.7314       1209
+KolAI-Nikud  acronyms                  150   0.7697   0.9305   0.7667        115
+KolAI-Nikud  colloquial                150   0.4106   0.8857   0.4067         61
+KolAI-Nikud  foreign                   150   0.7871   0.9573   0.7867        118
+KolAI-Nikud  gender                    151   0.8487   0.9754   0.8477        128
+KolAI-Nikud  homographs                151   0.8966   0.9473   0.8742        132
+KolAI-Nikud  ilspeech-v2               150   0.9142   0.9791   0.4133         62
+KolAI-Nikud  minimal stress pairs      150   0.8467   0.9381   0.8467        127
+KolAI-Nikud  names                     150   0.8733   0.9604   0.8733        131
+KolAI-Nikud  penultimate stress        150   0.9139   0.9862   0.9133        137
+KolAI-Nikud  rare phonemes             150   0.596    0.9142   0.6            90
+KolAI-Nikud  slang                     151   0.7244   0.9284   0.7152        108
