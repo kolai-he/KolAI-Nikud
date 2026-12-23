@@ -14,6 +14,8 @@ KolAI-Nikud. It is the model behind the Hebrew phone voice of ICALL in productio
 SHA-256: FP16 `4fedaef64c5c41cc528da93858ae5940eb2c5bb089d29e8a44f93c57204a42e2`,
 INT8 `55438b808b41f4105ed36e5f53b6923e7a95bbd09647f20faaa3e5e74e36923b`.
 
+> **Credit: KolAI-Nikud is a fine-tuning of [RenikudPlus](https://huggingface.co/notmax123/RenikudPlus), created by [Maxim Melichov](https://github.com/maxmelichov), author of [BlueTTS](https://github.com/maxmelichov/BlueTTS).**
+
 ## Quick start
 
 ```bash
